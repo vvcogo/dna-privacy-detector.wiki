@@ -1,9 +1,9 @@
 Since a short tandem repeat (STR) is a repetition of a small string, the number of different possible combinations is initially equal to the size of the repeated pattern, PS. A read can start with each different letter from the string, which in the case of DYS392 ([TAT]n) creates three possibilities (PS=3) for base sequences, with strings starting with TAT, ATT or TTA.
 
-For s=10, any read with this size matching entirely this entry should be only TATTATTATT, ATTATTATTA, or TTATTATTAT. PS new base sequences are created for each known mutation (the number of mutations is represented by M), which increases the number of base sequences to (M+1)*PS. Left and right flanking sequences are concatenated with each base sequence, creating all possible combinations, which we call long sequences.
+For s=10, any read with this size matching entirely this entry should be only TATTATTATT, ATTATTATTA, or TTATTATTAT. PS new base sequences are created for each known mutation (the number of mutations is represented by M), which increases the number of base sequences to (M+1)\*PS. Left and right flanking sequences are concatenated with each base sequence, creating all possible combinations, which we call long sequences.
  Each long sequence is composed by a left flanking sequence, a base sequence and a right flanking sequence.
  
-There are a total of TLS=FL*((M+1)*PS)*FR long sequences for each STR analyzed, where FL and FR are the number of known left and right flanking sequences, respectively. For each long sequence with size LS, we create LS-s+1 privacy-sensitive sequences with s nucleotides each. The figure illustrates the steps that create the long sequences, and transform them in privacy-sensitive sequences with size 10 (this is a illustrative size, we use s=30 in our experiments).
+There are a total of TLS=FL\*((M+1)\*PS)\*FR long sequences for each STR analyzed, where FL and FR are the number of known left and right flanking sequences, respectively. For each long sequence with size LS, we create LS-s+1 privacy-sensitive sequences with s nucleotides each. The figure illustrates the steps that create the long sequences, and transform them in privacy-sensitive sequences with size 10 (this is a illustrative size, we use s=30 in our experiments).
 
 ![](http://homepages.lasige.di.fc.ul.pt/~vielmo/img/privacy-detector/base-flanking.png)
  
