@@ -19,7 +19,9 @@ The steps we perform to obtain the privacy-sensitive sequences from this method 
 * In "Output Options", select ASCII with TAB delimiters and uncheck the "make first row the column heading" option.
 * Click on "Download" and save the resulting file on your computer. 	
 * Create the long sequences by removing the TAB separators from the file downloaded in the previous step and transforming all characters from lowercase to uppercase. If you are using GNU/Linux, the following command can be used in the bash shell: 
-```$ cat Human\ Chr\ Y.txt | tr -d "\t" | tr '[:lower:]' '[:upper:]' >> longSequences.txt ```
+```
+$ cat Human\ Chr\ Y.txt | tr -d "\t" | tr '[:lower:]' '[:upper:]' >> longSequences.txt 
+```
 * Transform each long sequence in privacy-sensitive sequences with size s. If you are using GNU/Linux, the following command can be used in the bash shell:	
 ```
  $ s=30; for ls in `cat longSequences.txt`; do i=0; size=`echo $ls | wc -m`; while true; do test $i -lt $(( size - s )) && echo ${ls:i:s} >> sensitiveSTRSequences.txt || break; (( i += 1 )); done; done
