@@ -21,5 +21,5 @@ The steps we perform to obtain the privacy-sensitive sequences from this method 
 * Create the long sequences by removing the TAB separators from the file downloaded in the previous step and transforming all characters from lowercase to uppercase. If you are using GNU/Linux, the following command can be used in the bash shell: 
 `$ cat Human\ Chr\ Y.txt | tr -d "\t" | tr '[:lower:]' '[:upper:]' >> longSequences.txt ` 	
 * Transform each long sequence in privacy-sensitive sequences with size s. If you are using GNU/Linux, the following command can be used in the bash shell:	
-`$ s=30; for ls in `cat longSequences.txt`; do i=0; \ 	size=`echo $ls | wc -m`; while true; \ 	do test $i -lt $(( size - s )) \ 	&& echo ${ls:i:s} >> sensitiveSTRSequences.txt \ 	|| break; (( i += 1 )); \ 	done; done ` 	
+`$ s=30; for ls in \`cat longSequences.txt\`; do i=0; size=\`echo $ls | wc -m\`; while true; do test $i -lt $(( size - s )) && echo ${ls:i:s} >> sensitiveSTRSequences.txt || break; (( i += 1 )); done; done` 	
 * The resulting file contains one small raw sequence (s=30) per line, which is provided as input to create the knowledge database in the detection method. 
