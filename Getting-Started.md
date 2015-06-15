@@ -29,3 +29,15 @@ options:
 	threads: the number of threads running the test
 	write: true for writing the output in the respective files
 ```
+
+Some small knowledge databases can be downloaded in the following address:
+```
+$  wget -q -nd -r -A "*.txt" http://homepages.lasige.di.fc.ul.pt/~vielmo/files/privacy-detector/
+```
+
+To a straightforward execution of these samples, run the following commands:
+```
+$ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_bp.txt BP 100 1000GP_HG00475.txt 10 1 1 false
+$ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_aa.txt AA 100 1000GP_HG00475.txt 10 1 1 false
+$ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_bp.txt ALL 100 1000GP_HG00475.txt 10 1 1 false
+```
