@@ -1,4 +1,3 @@
-In the following paragraphs, we describe the details about how to obtain the genomes used in the experimental evaluation. 
 The steps we perform to obtain the test entries of an entire human genome are:
 
 * Download all VCF files (*genotypes.vcf.gz and *genotypes.vcf.gz.tbi) from the 1000 Genomes project at ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20110521/ (approx. 142GB).
