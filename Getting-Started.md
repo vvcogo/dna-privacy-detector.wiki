@@ -47,5 +47,5 @@ $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDe
 The output from any of these commands contains a header and a line with the corresponding results as presented here:
 ```
 TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|BfSize|InsertTime|InsertOperations|InsertThroughput|GenomeFile|NumThreads|ContainTime|ContainOperations|ContainThroughput|NumSensitive|PercentageSensitive
-1.434543790901E12|knowledge_bp.txt|ALL|100|0.001|6|1578|0.002|100|50000.0|1000GP_HG00475.txt|1|0.501|10|19.960079840319363|1|0.1
+1.434544510312E12|knowledge_all.txt|ALL|100|0.001|6|1578|0.001|100|100000.0|1000GP_HG00475.txt|1|0.501|10|19.960079840319363|1|0.1
 ```
