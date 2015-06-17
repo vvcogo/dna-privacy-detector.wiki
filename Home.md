@@ -5,7 +5,7 @@ Welcome to the dna-privacy-detector wiki!
 
 The dna-privacy-detector is a method that systematically detects privacy-sensitive DNA segments coming directly from an input stream, using as reference a knowledge database of known privacy-sensitive nucleic and amino acid sequences.
 
-A tutorial on how to obtain the privacy-sensitivity detector and execute it is available at:
+A tutorial on how to obtain the dna-privacy-detector and execute it is available at:
 * [Getting Started](https://github.com/vvcogo/privacy-detector/wiki/Getting-Started)
 
 The tutorials on how to obtain the knowledge databases are available at:
@@ -17,5 +17,3 @@ A tutorial on how to obtain a whole genome is available at:
 * [Obtaining Whole Genomes](https://github.com/vvcogo/privacy-detector/wiki/Obtaining-Whole-Genomes)
 
 This project uses a Bloom filter implementation available [here](https://github.com/vvcogo/java-longfastbloomfilter).
-
-
