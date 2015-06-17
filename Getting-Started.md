@@ -35,12 +35,12 @@ $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDe
 ```
 
 * only amino acids:
-```
+```bash
 $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_aa.txt AA 100 1000GP_HG00475.txt 10 1 1 false
 ```
 
 * both nucleic and amino acids:
-```
+```bash
 $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_all.txt ALL 100 1000GP_HG00475.txt 10 1 1 false
 ```
 
