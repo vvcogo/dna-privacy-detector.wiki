@@ -37,13 +37,11 @@ $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDe
 * only amino acids:
 ```
 $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_aa.txt AA 100 1000GP_HG00475.txt 10 1 1 false
-TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|BfSize|InsertTime|InsertOperations|InsertThroughput|GenomeFile|NumThreads|ContainTime|ContainOperations|ContainThroughput|NumSensitive|PercentageSensitive
-1.434543755418E12|knowledge_aa.txt|AA|100|0.001|6|1578|0.001|100|100000.0|1000GP_HG00475.txt|1|0.502|10|19.9203187250996|1|0.1
 ```
 
 * both nucleic and amino acids:
 ```
-$ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_bp.txt ALL 100 1000GP_HG00475.txt 10 1 1 false
+$ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_all.txt ALL 100 1000GP_HG00475.txt 10 1 1 false
 ```
 
 The output from any of these commands contains a header and a line with the corresponding results as presented here:
