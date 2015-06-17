@@ -49,3 +49,10 @@ The output from any of these commands contains a header and a line with the corr
 TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|BfSize|InsertTime|InsertOperations|InsertThroughput|GenomeFile|NumThreads|ContainTime|ContainOperations|ContainThroughput|NumSensitive|PercentageSensitive
 1.434544510312E12|knowledge_all.txt|ALL|100|0.001|6|1578|0.001|100|100000.0|1000GP_HG00475.txt|1|0.501|10|19.960079840319363|1|0.1
 ```
+
+## Running Real Examples
+The next steps to use the **DNA-Privacy Detector** in real scenarios encompass obtaining the complete knowledge databases and the whole genome sequence as explained in the following tutorials:
+* [Obtaining the Short Tandem Repeats](https://github.com/vvcogo/privacy-detector/wiki/Obtaining-the-Short-Tandem-Repeats)
+* [Obtaining the Disease-Related Genes](https://github.com/vvcogo/privacy-detector/wiki/Obtaining-the-Disease-Related-Genes)
+* [Obtaining the Genomic Variations](https://github.com/vvcogo/privacy-detector/wiki/Obtaining-the-Genomic-Variations)
+* [Obtaining Whole Genomes](https://github.com/vvcogo/privacy-detector/wiki/Obtaining-Whole-Genomes)
