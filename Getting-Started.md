@@ -30,7 +30,7 @@ options:
 	write: true for writing the output in the respective files
 ```
 
-Some small knowledge databases can be downloaded in the following address:
+Some small knowledge databases can be downloaded from the following address:
 ```
 $  wget -q -nd -r -A "*.txt" http://homepages.lasige.di.fc.ul.pt/~vielmo/files/dna-privacy-detector/
 ```
