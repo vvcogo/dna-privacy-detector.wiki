@@ -49,6 +49,24 @@ The output from any of these commands contains a header and a line with the corr
 TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|BfSize|InsertTime|InsertOperations|InsertThroughput|GenomeFile|NumThreads|ContainTime|ContainOperations|ContainThroughput|NumSensitive|PercentageSensitive
 1.434544510312E12|knowledge_all.txt|ALL|100|0.001|6|1578|0.001|100|100000.0|1000GP_HG00475.txt|1|0.501|10|19.960079840319363|1|0.1
 ```
+where each column is:
+* **TimeStamp**: the time when the test started
+* **KnowledgeFile**: the knowledge file passed as argument
+* **AcidType**: the acid type in the knowledge database
+* **KnowledgeEntries**: the number of entries in the knowledge file
+* **FalsePositiveRatio**: the configured false positive ratio
+* **NumHashes**: the optimal number of hashes for the bloom filter
+* **BfSize**: the resulting Bloom filter size
+* **InsertTime**: the time spent inserting elements from the knowledge database in the Bloom filter
+* **InsertOperations**: the number of insert operations in the Bloom filter
+* **InsertThroughput**: the throughput achieved when inserting elements in the Bloom filter
+* **GenomeFile**: the input file for testing
+* **NumThreads**: the configured number of threads used in the experiment
+* **ContainTime**: the time spent checking if the Bloom filter contained the input sequences from the genome
+* **ContainOperations**: the number of contain operation executed in the test
+* **ContainThroughput**: the throughput achieved when testing if the Bloom filter contained the input sequences
+* **NumSensitive**: the number of input sequences considered privacy-sensitive
+* **PercentageSensitive**: the percentage of privacy-sensitive sequences in the whole input genome
 
 ## Running Real Examples
 The next steps to use the **DNA-Privacy Detector** in real scenarios encompass obtaining the complete knowledge databases and the whole genome sequence as explained in the following tutorials:
