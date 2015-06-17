@@ -50,21 +50,21 @@ TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|B
 1.434544510312E12|knowledge_all.txt|ALL|100|0.001|6|1578|0.001|100|100000.0|1000GP_HG00475.txt|1|0.501|10|19.960079840319363|1|0.1
 ```
 where each column is:
-* **TimeStamp**: the time when the test started
+* **TimeStamp**: the time when the test started (obtained with System.currentTimeMillis())
 * **KnowledgeFile**: the knowledge file passed as argument
-* **AcidType**: the acid type in the knowledge database
+* **AcidType**: the acid type in the knowledge database (BP, AA, or ALL)
 * **KnowledgeEntries**: the number of entries in the knowledge file
 * **FalsePositiveRatio**: the configured false positive ratio
-* **NumHashes**: the optimal number of hashes for the bloom filter
-* **BfSize**: the resulting Bloom filter size
-* **InsertTime**: the time spent inserting elements from the knowledge database in the Bloom filter
+* **NumHashes**: the optimal number of hashes for the Bloom filter
+* **BfSize**: the resulting Bloom filter size (in Bytes)
+* **InsertTime**: the time spent inserting elements from the knowledge database in the Bloom filter (in ms)
 * **InsertOperations**: the number of insert operations in the Bloom filter
-* **InsertThroughput**: the throughput achieved when inserting elements in the Bloom filter
+* **InsertThroughput**: the throughput achieved when inserting elements in the Bloom filter (in operations/s)
 * **GenomeFile**: the input file for testing
 * **NumThreads**: the configured number of threads used in the experiment
-* **ContainTime**: the time spent checking if the Bloom filter contained the input sequences from the genome
+* **ContainTime**: the time spent checking if the Bloom filter contained the input sequences from the genome (in ms)
 * **ContainOperations**: the number of contain operation executed in the test
-* **ContainThroughput**: the throughput achieved when testing if the Bloom filter contained the input sequences
+* **ContainThroughput**: the throughput achieved when testing if the Bloom filter contained the input sequences (in operations/s)
 * **NumSensitive**: the number of input sequences considered privacy-sensitive
 * **PercentageSensitive**: the percentage of privacy-sensitive sequences in the whole input genome
 
