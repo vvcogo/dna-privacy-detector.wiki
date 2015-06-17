@@ -5,7 +5,7 @@ For s=10, any read with this size matching entirely this entry should be only TA
  
 There are a total of TLS=FL\*((M+1)\*PS)\*FR long sequences for each STR analyzed, where FL and FR are the number of known left and right flanking sequences, respectively. For each long sequence with size LS, we create LS-s+1 privacy-sensitive sequences with s nucleotides each. The figure illustrates the steps that create the long sequences, and transform them in privacy-sensitive sequences with size 10 (this is a illustrative size, we use s=30 in our experiments).
 
-![](http://homepages.lasige.di.fc.ul.pt/~vielmo/img/privacy-detector/base-flanking.png)
+![](http://homepages.lasige.di.fc.ul.pt/~vielmo/img/dna-privacy-detector/base-flanking.png)
  
 We ignore portions of flanking regions that could lead to the creation of a sequence entry to the knowledge database composed only by N characters. This is important for two reasons: (i) a sequence block composed only by N characters will never disclosure private information about individuals, and (ii) almost 10\% of our genome still contains blocks with this letter because sequencing and alignment solutions cannot determine precisely which nucleotides should be placed in that positions. Note that (ii) would lead to an unnecessary increasing of 10\% in the amount of privacy-sensitive sequences.
 
