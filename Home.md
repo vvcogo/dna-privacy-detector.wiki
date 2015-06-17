@@ -1,6 +1,9 @@
+<img src="http://homepages.lasige.di.fc.ul.pt/~vielmo/img/dna-privacy-detector/dna-privacy-detector-logo.png"
+ alt="FS-BioBench logo" title="FS-BioBench"/>
+
 Welcome to the privacy-detector wiki!
 
-The privacy-sensitivity detector is a method that systematically detects privacy-sensitive DNA segments coming directly from an input stream, using as reference a knowledge database of known privacy-sensitive nucleic and amino acid sequences.
+The dna-privacy-detector is a method that systematically detects privacy-sensitive DNA segments coming directly from an input stream, using as reference a knowledge database of known privacy-sensitive nucleic and amino acid sequences.
 
 A tutorial on how to obtain the privacy-sensitivity detector and execute it is available at:
 * [Getting Started](https://github.com/vvcogo/privacy-detector/wiki/Getting-Started)
