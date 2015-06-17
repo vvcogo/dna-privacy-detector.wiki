@@ -5,7 +5,7 @@ wget https://github.com/vvcogo/java-longfastbloomfilter/releases/download/v0.2/l
 
 Download the latest version of the privacy-sensitivity detector:
 ```
-$ wget https://github.com/vvcogo/privacy-detector/releases/download/v0.1/privacy_detector.jar
+$ wget https://github.com/vvcogo/dna-privacy-detector/releases/download/v0.1/privacy_detector.jar
 ```
 
 Execute the MainDetector class:
@@ -32,7 +32,7 @@ options:
 
 Some small knowledge databases can be downloaded in the following address:
 ```
-$  wget -q -nd -r -A "*.txt" http://homepages.lasige.di.fc.ul.pt/~vielmo/files/privacy-detector/
+$  wget -q -nd -r -A "*.txt" http://homepages.lasige.di.fc.ul.pt/~vielmo/files/dna-privacy-detector/
 ```
 
 To a straightforward execution of these samples, run the following commands:
