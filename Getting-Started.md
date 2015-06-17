@@ -9,35 +9,45 @@ where arguments (\<ARGS\>) are:
 ```
 <P> <OPT> <KNOWLEDGE_FILE> <ACID_TYPE> <N> <GENOME_FILE> <GENOME_LINES> <TASKS <THREADS> <WRITE>
 ```
-* **P**: the false positive probability (e.g., 0.000001 for 1 in a million)
+* **P**: the false positive ratio (e.g., 0.000001 for 1 in a million)
 * **OPT**: the limits of performance optimization (e.g., 0.2 for 20%)
 * **KNOWLEDGE_FILE**: the input file for filling the BloomFilter
-* **ACID_TYPE**: the acid type (BP, AA or ALL)
+* **ACID_TYPE**: the acid type in the knowledge file (BP, AA, or ALL)
 * **N**: the expected number of elements in the knowledge file
 * **GENOME_FILE**: the input file for testing
 * **GENOME_LINES**: the number of lines in the genome file
 * **TASKS**: the number of tasks to be created
-* **THREADS**: the number of threads running the test
-* **WRITE**: a boolean for writing the output in the respective files (e.g., true)
+* **THREADS**: the number of threads to run the test
+* **WRITE**: true for writing the output in the respective files or false to void the output
 
 ## A Straightforward Example
-Download the latest version of the required Bloom filter:
-```bash
-$ wget https://github.com/vvcogo/java-longfastbloomfilter/releases/download/v0.2/long_bloomfilter.jar
-```
-
-Download the latest version of the dna-privacy-detector:
+Download the latest version of the dna-privacy-detector, the required Bloom filter, and some small knowledge databases with the following commands:
 ```bash
 $ wget https://github.com/vvcogo/dna-privacy-detector/releases/download/v0.1/privacy_detector.jar
-```
-Some small knowledge databases can be downloaded from the following address:
-```bash
-$  wget -q -nd -r -A "*.txt" http://homepages.lasige.di.fc.ul.pt/~vielmo/files/dna-privacy-detector/
+$ wget https://github.com/vvcogo/java-longfastbloomfilter/releases/download/v0.2/long_bloomfilter.jar
+$ wget -q -nd -r -A "*.txt" http://homepages.lasige.di.fc.ul.pt/~vielmo/files/dna-privacy-detector/
 ```
 
-To a straightforward execution of these samples, run the following commands:
+Run the following command to execute an experiment with a knowledge database containing:
+* only nucleic acids:
 ```bash
 $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_bp.txt BP 100 1000GP_HG00475.txt 10 1 1 false
+```
+
+* only amino acids:
+```
 $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_aa.txt AA 100 1000GP_HG00475.txt 10 1 1 false
+TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|BfSize|InsertTime|InsertOperations|InsertThroughput|GenomeFile|NumThreads|ContainTime|ContainOperations|ContainThroughput|NumSensitive|PercentageSensitive
+1.434543755418E12|knowledge_aa.txt|AA|100|0.001|6|1578|0.001|100|100000.0|1000GP_HG00475.txt|1|0.502|10|19.9203187250996|1|0.1
+```
+
+* both nucleic and amino acids:
+```
 $ java -cp ".:long_bloomfilter.jar:privacy_detector.jar" privacy_detector.MainDetector 0.001 0.2 knowledge_bp.txt ALL 100 1000GP_HG00475.txt 10 1 1 false
+```
+
+The output from any of these commands contains a header and a line with the corresponding results as presented here:
+```
+TimeStamp|KnowledgeFile|AcidType|KnowledgeEntries|FalsePositiveRatio|NumHashes|BfSize|InsertTime|InsertOperations|InsertThroughput|GenomeFile|NumThreads|ContainTime|ContainOperations|ContainThroughput|NumSensitive|PercentageSensitive
+1.434543790901E12|knowledge_bp.txt|ALL|100|0.001|6|1578|0.002|100|50000.0|1000GP_HG00475.txt|1|0.501|10|19.960079840319363|1|0.1
 ```
