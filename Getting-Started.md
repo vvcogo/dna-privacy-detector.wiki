@@ -3,7 +3,7 @@ Download the latest version of the required Bloom filter:
 wget https://github.com/vvcogo/java-longfastbloomfilter/releases/download/v0.2/long_bloomfilter.jar
 ```
 
-Download the latest version of the privacy-sensitivity detector:
+Download the latest version of the dna-privacy-detector:
 ```
 $ wget https://github.com/vvcogo/dna-privacy-detector/releases/download/v0.1/privacy_detector.jar
 ```
